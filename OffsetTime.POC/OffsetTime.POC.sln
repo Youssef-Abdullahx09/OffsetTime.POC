@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OffsetTime.POC", "OffsetTime.POC.csproj", "{CDEA0FD5-E82A-486A-8640-4A30E8BD7848}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CDEA0FD5-E82A-486A-8640-4A30E8BD7848}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CDEA0FD5-E82A-486A-8640-4A30E8BD7848}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CDEA0FD5-E82A-486A-8640-4A30E8BD7848}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CDEA0FD5-E82A-486A-8640-4A30E8BD7848}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

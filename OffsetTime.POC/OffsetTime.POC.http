@@ -1,0 +1,6 @@
+@OffsetTime.POC_HostAddress = http://localhost:5202
+
+GET {{OffsetTime.POC_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
